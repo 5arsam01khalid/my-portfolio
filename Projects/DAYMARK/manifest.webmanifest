@@ -1,0 +1,10 @@
+{
+  "name": "DAYMARK — Your personal workspace",
+  "short_name": "DAYMARK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#11152a",
+  "description": "A calmer way to organise your days and build your months.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

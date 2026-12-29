@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101426" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="DAYMARK" />
+  <meta name="description" content="A calmer way to organise your days and build your months." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <title>DAYMARK — Your personal workspace</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="DAYMARK home"><span class="brand-mark">D</span><span>DAYMARK<small>YOUR WORKSPACE</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="sideNav" class="side-nav"></nav>
+      <div class="sidebar-bottom"><div class="avatar">A</div><div><b>My space</b><small>Personal workspace</small></div><span class="online-dot"></span></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-brand" id="mobileHome"><span class="brand-mark">D</span> DAYMARK</button><div class="top-date" id="topDate"></div><button class="profile-chip" aria-label="Personal workspace"><span class="avatar small-avatar">A</span><span>My space</span></button></header>
+      <div class="content" id="content"></div>
+      <footer class="footer">DAYMARK <span>·</span> A calmer way to build your days.</footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Main navigation"></nav>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden><form class="modal" id="modalForm"><button type="button" class="modal-close" id="modalClose" aria-label="Close">×</button><span class="eyebrow">DAYMARK</span><h2 id="modalTitle">Add task</h2><label id="modalLabel">What would you like to track?<input id="modalInput" maxlength="90" required placeholder="Write something meaningful…" /></label><label id="priorityWrap">Priority<select id="modalPriority"><option value="important">Important</option><option value="normal" selected>Normal</option></select></label><label id="targetWrap" hidden>Target number<input id="modalTarget" type="number" min="1" value="10" /></label><button class="primary wide" type="submit">Save <span>↗</span></button></form></div>
+  <script src="app.js"></script>
+</body>
+</html>
